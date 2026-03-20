@@ -1,0 +1,7 @@
+10 ./bin/tsk3
+5 ./bin/tsk2
+30 ./bin/tsk2
+20 ./bin/tsk1
+6 date
+7 echo "Exampl messedge"
+9 pwd
